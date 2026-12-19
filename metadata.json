@@ -1,0 +1,6 @@
+{
+  "name": "A Little World For You",
+  "description": "A vintage Bollywood-inspired romantic birthday scrapbook featuring eight interactive chapters, polaroid memories, love letters, a film reel, interactive birthday cake, and a surprise gift box.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
